@@ -27,13 +27,13 @@ Where methods were used together, the mark joins them (+). Where they changed ov
 
 A research codebase dedicated to developing the core algorithms behind my work on Bogotá's BRT system. Unlike the broader OSLTM repository, which serves as a sandbox for experimentation and rapid prototyping, this project focuses on a carefully curated collection of production-quality implementations that support reproducible statistical analyses.
 
-Every algorithm is rewritten by hand, without autocompletion or agentic assistance, as a deliberate exercise in understanding. Rather than optimizing for development speed, the project prioritizes code that can be fully explained, verified, and maintained, ensuring that every statistical result is backed by implementations I genuinely understand.
+The foundations (data pipeline, day-type and seasonality analyses) were written by hand. Development is now AI-assisted, but intentionally so: work proceeds one research question at a time, every change is reviewed, and every statistical method is studied and understood before its results are trusted. Unlike OSLTM, this project's goal is results rigorous enough to publish.
 
 **Themes:** reproducible research, statistical computing
 
 **Skills:** Python, Statistical Computing, Data Engineering, Scientific Computing
 
-**Craft:** ✍️
+**Craft:** ✍️ + 💬 Claude (Opus 5) → 👾 Claude Code (Opus 5.5)
 
 **Repository:** 🔗 [tm](https://github.com/este6an13/tm)
 
